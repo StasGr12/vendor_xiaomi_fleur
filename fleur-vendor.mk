@@ -1158,6 +1158,7 @@ PRODUCT_PACKAGES += \
     libwa_refocus \
     libwa_rtdof \
     libwa_widelens_undistort \
+    libwifi-hal-mtk \
     libwo \
     libwpfa \
     libmtkcam_streaminfo_plugin-p1stt \
